@@ -321,6 +321,9 @@ export default async function AboutPage() {
               <h3 className="mt-3 font-serif text-2xl font-semibold text-foreground">
                 Talib Ul Islam
               </h3>
+              <p className="mt-1 text-balance text-sm font-medium text-gold">
+                Pursuing B.Sc. (Hons.) Geology at Cluster University Srinagar
+              </p>
             </article>
 
             {showDeveloperCredits ? (
