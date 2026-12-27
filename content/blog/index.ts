@@ -1,4 +1,3 @@
-import { sevenFsGoalSetting } from "./posts/7fs-goal-setting";
 import { abdAlRahmanIbnAwfFiqh } from "./posts/abd-al-rahman-ibn-awf-fiqh";
 import { fivePillarsOfIslam } from "./posts/five-pillars-of-islam";
 import { howLongToMemorizeTheQuran } from "./posts/how-long-to-memorize-the-quran";
@@ -14,7 +13,6 @@ import type { BlogPost } from "./types";
 
 /** Every blog post published from the codebase, newest first. Add a new post's import here. */
 export const BLOG_POSTS: readonly BlogPost[] = [
-  sevenFsGoalSetting,
   howLongToMemorizeTheQuran,
   tajweedRulesForBeginners,
   legalRulingsAndFatawa,
