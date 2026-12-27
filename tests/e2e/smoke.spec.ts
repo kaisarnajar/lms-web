@@ -5,11 +5,15 @@ test.skip(!hasDatabase, "DATABASE_URL_TEST is not set");
 
 const PUBLIC_PAGES = ["/", "/courses", "/blog", "/fatwa", "/library", "/bookstore", "/teachers", "/announcements", "/login", "/register"];
 
+// Vercel serves this script only on its own deployments, so here it is a 404 page; a CSP refusal words it differently.
+const MISSING_VERCEL_SCRIPT = /\/_vercel\/insights\/script\.js' because its MIME type/;
+
 test("public pages load under the enforced CSP without violations", async ({ page }) => {
   const violations: string[] = [];
   const serverErrors: string[] = [];
   const unauthorized: string[] = [];
   page.on("console", (message) => {
+    if (MISSING_VERCEL_SCRIPT.test(message.text())) return;
     if (/content security policy|refused to (load|execute|apply)/i.test(message.text())) violations.push(message.text());
   });
   page.on("pageerror", (error) => violations.push(error.message));
