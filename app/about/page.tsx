@@ -39,7 +39,7 @@ const committeeMembers: { name: string; initials: string; image?: string }[] = [
   { name: "Huzaif-ul-Riyaz", initials: "HR" },
   { name: "Moazim Riyaz", initials: "MR" },
   { name: "Hafiz Abdul Basit", initials: "AB" },
-  { name: "Mufti Shakeel Ah Qasmi", initials: "SQ" },
+  { name: "Mufti Shakeel Ah Qasmi", initials: "SQ", image: "/team/mufti-shakeel-ah-qasmi.jpg" },
   { name: "Mufti Adil Ahmad Jamie", initials: "AJ" },
   { name: "Mufti Asif Ah Qasmi", initials: "AQ" },
 ];
