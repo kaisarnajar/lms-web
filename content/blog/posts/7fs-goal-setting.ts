@@ -1,23 +1,23 @@
 import type { BlogPost } from "../types";
 
-const slug = "7fs-goal-setting-2027";
+const slug = "7fs-goal-setting";
 
 /**
  * Written by the editorial team; awaiting review by an academy scholar
  * (hadith wording and gradings). Remove this note once reviewed.
  */
-export const sevenFsGoalSetting2027: BlogPost = {
+export const sevenFsGoalSetting: BlogPost = {
   slug,
-  title: "The 7 Fs: How to Plan a Balanced 2027 as a Muslim",
+  title: "The 7 Fs: How to Plan a Balanced Year as a Muslim",
   excerpt:
-    "Faith, Family, Fitness, Finances, Friends, Fun and Future. A simple way to set goals for 2027 that gives every part of your life its right, with guidance from the Quran and Sunnah.",
+    "Faith, Family, Fitness, Finances, Friends, Fun and Future. A simple way to set goals for the year that gives every part of your life its right, with guidance from the Quran and Sunnah.",
   author: "Darse Quran Academy Editorial Team",
   publishedAt: "2026-12-23T09:30:00.000Z",
   updatedAt: "2026-12-23T09:30:00.000Z",
   featuredOnHomepage: false,
   featuredAt: null,
   coverImage: {
-    src: "/blog/7fs-goal-setting-2027/cover.webp",
+    src: "/blog/7fs-goal-setting/cover.webp",
     alt: "Seven glowing lanterns named Faith, Family, Fitness, Finances, Friends, Fun and Future above a path to a mosque at dawn",
     width: 1600,
     height: 900,
@@ -29,7 +29,7 @@ Every January, many of us write the same list. Lose weight. Save money. Read mor
 
 Often the problem is not laziness. The list was lopsided. We planned for one part of life and forgot the rest, and the forgotten parts pulled us back. The man who doubles his income but no longer knows his children has not had a good year. Neither has the student who prays all night and sleeps through every class.
 
-This article offers a simple way to plan the whole of your life for 2027, using seven words that begin with F: Faith, Family, Fitness, Finances, Friends, Fun and Future. For each one you will find what Islam teaches, a few honest questions, and goals small enough to keep. At the end, you will put it all on one page.
+This article offers a simple way to plan the whole of your life for the year ahead, using seven words that begin with F: Faith, Family, Fitness, Finances, Friends, Fun and Future. For each one you will find what Islam teaches, a few honest questions, and goals small enough to keep. At the end, you will put it all on one page.
 
 ## Where the 7 Fs come from
 
@@ -56,7 +56,7 @@ That changes what balance means. It is not about feeling relaxed, or giving ever
 
 Most versions of the 7 Fs draw life as a pie with seven equal slices. A Muslim should draw it differently. Faith is not one slice beside the gym and the bank account. It is the root of the tree, and the other six are branches that live from it.
 
-![A tree showing the 7 Fs: Faith is the roots, and Family, Fitness, Finances, Friends, Fun and Future are the branches](/blog/7fs-goal-setting-2027/seven-fs-tree.webp)
+![A tree showing the 7 Fs: Faith is the roots, and Family, Fitness, Finances, Friends, Fun and Future are the branches](/blog/7fs-goal-setting/seven-fs-tree.webp)
 
 The Prophet ﷺ taught that actions are judged by intentions, and that each person will have what they intended (Sahih al-Bukhari, 1). With the right intention, the other six areas can become worship too. He ﷺ told Sa'd ibn Abi Waqqas that he would be rewarded for whatever he spent for Allah's sake, even the morsel he put in his wife's mouth (Sahih al-Bukhari, 56).
 
@@ -67,11 +67,11 @@ The Quran holds both worlds in a single verse:
 > "But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you. And desire not corruption in the land. Indeed, Allah does not like corrupters."\\
 > (Surah Al-Qasas, 28:77)
 
-Look at the order. The Hereafter is what you seek. Your share of this world is what you do not forget. A good plan for 2027 keeps that order.
+Look at the order. The Hereafter is what you seek. Your share of this world is what you do not forget. A good plan for the year keeps that order.
 
 ## 1. Faith
 
-Start with what is obligatory. In a hadith qudsi, Allah says that nothing brings His servant closer to Him than what He has made obligatory, and that the servant then keeps drawing nearer through voluntary deeds until He loves him (Sahih al-Bukhari, 6502). So if Fajr is being missed, the first faith goal of 2027 is Fajr. It is not a long list of extra prayers.
+Start with what is obligatory. In a hadith qudsi, Allah says that nothing brings His servant closer to Him than what He has made obligatory, and that the servant then keeps drawing nearer through voluntary deeds until He loves him (Sahih al-Bukhari, 6502). So if Fajr is being missed, the first faith goal of the year is Fajr. It is not a long list of extra prayers.
 
 Next, choose something small and guard it. The Prophet ﷺ said that the deeds most beloved to Allah are the most constant, even if they are few (Sahih al-Bukhari, 6464). Two pages of Quran every day will carry you further than a full Juz on 1 January and nothing by the tenth.
 
@@ -88,7 +88,7 @@ Next, choose something small and guard it. The Prophet ﷺ said that the deeds m
 - Correct my recitation with a teacher before the end of June.
 - Give a fixed amount in charity every month, however small.
 
-There is also a gift in the calendar. Ramadan 1448 is expected to begin around 8 or 9 February 2027, depending on the sighting of the moon. That is less than six weeks after the year starts. Use January to warm up, and let Ramadan strengthen the habits you want to keep until December.
+There is also a gift in the calendar. Ramadan comes about eleven days earlier each year, so find out when it is expected this time, depending on the sighting of the moon, and mark it in your plan. Use the weeks before it to warm up, and let Ramadan strengthen the habits you want to keep for the rest of the year.
 
 ## 2. Family
 
@@ -136,7 +136,7 @@ Most of us notice health only when it leaves. Do not wait for a doctor to write 
 - Walk for 30 minutes, five days a week.
 - Be in bed by a fixed time after Isha, with the phone in another room.
 - Replace sugary drinks with water on weekdays.
-- Have one full health check-up in 2027.
+- Have one full health check-up this year.
 
 ## 4. Finances
 
@@ -211,7 +211,7 @@ So joy has a place, within limits. It should be halal, it should not push out a 
 - One family outing every month, written in the calendar.
 - Take up one halal hobby, such as gardening, calligraphy, swimming or cooking.
 - Put a daily limit on social media and give that time to something real.
-- Plan one trip in 2027, even a short one.
+- Plan one trip this year, even a short one.
 
 ## 7. Future
 
@@ -231,7 +231,7 @@ He ﷺ also said that whoever makes the Hereafter their goal, Allah places richn
 **Ask yourself:**
 
 - What do I want to be able to do by December that I cannot do now?
-- If 2027 were my last year, what would I regret leaving undone?
+- If this were my last year, what would I regret leaving undone?
 - What am I building that will outlive me?
 
 **Goals you could set:**
@@ -252,7 +252,7 @@ Reading about balance feels good. Writing it down is what helps. Take a sheet of
 5. **Give each goal a when and a where:** "I will read more" becomes "After Fajr, at my desk, I will read two pages."
 6. **Ask Allah:** Make dua for your plan. For the bigger decisions, pray istikhara, which the Prophet ﷺ taught his Companions for all their matters (Sahih al-Bukhari, 1166).
 
-![An open journal titled My 2027, with one small handwritten goal for each of the 7 Fs](/blog/7fs-goal-setting-2027/my-2027-journal.webp)
+![An open journal titled My Year, with one small handwritten goal for each of the 7 Fs](/blog/7fs-goal-setting/my-year-journal.webp)
 
 Those are examples, not orders. A mother with a newborn, a student in exam year and a retired teacher should not have the same page. Allah does not burden a soul beyond what it can bear (Surah Al-Baqarah, 2:286), so do not do it to yourself.
 
@@ -280,7 +280,7 @@ You will also miss days. When you do, avoid the two common traps, which are givi
 
 ## One year, seven rights
 
-Picture the last night of December 2027. You are sitting with this same sheet of paper, a little creased by now. Some goals are ticked. Some were changed. One or two did not happen.
+Picture the last night of December. You are sitting with this same sheet of paper, a little creased by now. Some goals are ticked. Some were changed. One or two did not happen.
 
 But your prayers are steadier. Your mother is used to your call. You climb the stairs without stopping. You owe less and give more. You have a friend who asks about your Quran, a photo from a day when everyone laughed, and something small growing for the life to come.
 
@@ -291,6 +291,6 @@ That is a balanced year, and it is not built in one heroic week. It is built fro
 > "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."\\
 > (Surah Al-Baqarah, 2:201)
 
-May Allah put barakah in your 2027, and in all seven parts of it. Ameen.
+May Allah put barakah in your year, and in all seven parts of it. Ameen.
 `,
 };
