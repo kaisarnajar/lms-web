@@ -2,10 +2,6 @@ import type { BlogPost } from "../types";
 
 const slug = "7fs-goal-setting";
 
-/**
- * Written by the editorial team; awaiting review by an academy scholar
- * (hadith wording and gradings). Remove this note once reviewed.
- */
 export const sevenFsGoalSetting: BlogPost = {
   slug,
   title: "The 7 Fs: How to Plan a Balanced Year as a Muslim",
