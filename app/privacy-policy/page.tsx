@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { sourceSerif } from "@/utils/fonts/source-serif-4";
 import { BRAND_CONFIG } from "@/config/brand";
+import { PageHero } from "@/components/shared/PageHero";
 
 const pageUrl = `${BRAND_CONFIG.websiteUrl.replace(/\/$/, "")}/privacy-policy`;
 
@@ -108,10 +108,13 @@ const privacySections = [
     content: (
       <div className="space-y-2">
         <p className="leading-relaxed text-muted">
-          Our website may use cookies and similar technologies to improve website functionality, remember user preferences, analyze traffic, and enhance user experience.
+          Our website uses cookies and similar technologies to keep you signed in, remember preferences, and improve the site. With your consent, we also use Google Analytics 4, which sets cookies such as <span className="font-mono text-xs">_ga</span> and <span className="font-mono text-xs">_ga_*</span> to measure pages visited, approximate location, device and browser information, and website usage.
         </p>
         <p className="leading-relaxed text-muted">
-          You may disable cookies through your browser settings. However, some features of the website may not function properly.
+          If you are signed in, we send Google an internal, opaque account identifier so we can understand how the site is used. We never send your name or e-mail address to Google Analytics. Google processes this data under its own privacy policy.
+        </p>
+        <p className="leading-relaxed text-muted">
+          You can accept or decline analytics cookies in the consent banner and change your choice at any time through the Cookie settings link in the footer. You may also disable cookies in your browser; some features of the website may then not function properly.
         </p>
       </div>
     ),
@@ -189,7 +192,7 @@ const privacySections = [
     content: (
       <div className="space-y-2 text-muted">
         <p className="leading-relaxed">
-          Our website may use third-party services including payment gateways, analytics providers, communication platforms, and social media integrations.
+          Our website may use third-party services including payment gateways, analytics providers, communication platforms, and social media integrations. We use Google Analytics 4, provided by Google, to understand which pages are visited and how visitors use the website. It receives the information described in the Cookies section, including an opaque account identifier for signed-in users; it does not receive your name or e-mail address from us.
         </p>
         <p className="leading-relaxed">
           These third-party services operate under their own privacy policies, and {BRAND_CONFIG.name} is not responsible for their privacy practices.
@@ -271,30 +274,14 @@ const privacySections = [
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="min-h-screen bg-background">
-      {/* Hero Header */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#003527] via-teal-900 to-[#002117] px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div className="pattern-islamic absolute inset-0 opacity-10 mix-blend-overlay pointer-events-none" />
-        <div className="absolute left-0 right-0 top-0 h-1 bg-gradient-to-r from-[#cca72f]/0 via-[#cca72f] to-[#cca72f]/0 opacity-50"></div>
-        <div className="mx-auto max-w-4xl text-center">
-          <span className="inline-block rounded-full bg-brand-gold-alt/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-gold-alt border border-brand-gold-alt/20">
-            Privacy &amp; Data Security
-          </span>
-          <h1 className={`${sourceSerif.className} mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl`}>
-            Privacy Policy
-          </h1>
-          <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-brand-gold-alt"></div>
-          <p className="mt-4 text-sm text-white/80 sm:text-base">
-            Effective Date: <strong className="text-white">April 4, 2026</strong>
-          </p>
-        </div>
-      </section>
+    <div className="bg-background">
+      <PageHero title="Privacy Policy" description="Privacy & Data Security · Effective Date: December 22, 2026" />
 
       {/* Main Content Area */}
-      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="page-shell py-10 sm:py-12">
         {/* Preamble Card */}
-        <div className="card-elevated p-6 sm:p-8 mb-10 border-l-4 border-l-brand-gold-alt">
-          <h2 className={`${sourceSerif.className} text-xl font-bold text-foreground mb-3`}>
+        <div className="surface-card mb-8 border-l-4 border-l-gold p-6 sm:p-8">
+          <h2 className={`font-serif text-xl font-semibold text-foreground mb-3`}>
             Commitment to Your Privacy
           </h2>
           <p className="leading-relaxed text-muted text-sm sm:text-base">
@@ -308,14 +295,14 @@ export default function PrivacyPolicyPage() {
             <article
               key={sec.id}
               id={sec.id}
-              className="card-elevated p-6 sm:p-8 scroll-mt-24 transition-shadow hover:shadow-md"
+              className="surface-card scroll-mt-24 p-6 transition-shadow hover:shadow-md sm:p-8"
             >
               <div className="flex items-start gap-4">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary font-bold text-sm">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-muted text-gold font-bold text-sm">
                   {sec.number}
                 </span>
                 <div className="flex-1">
-                  <h2 className={`${sourceSerif.className} text-xl font-bold text-foreground mb-4`}>
+                  <h2 className={`font-serif text-xl font-semibold text-foreground mb-4`}>
                     {sec.title}
                   </h2>
                   <div className="text-sm sm:text-base text-muted">

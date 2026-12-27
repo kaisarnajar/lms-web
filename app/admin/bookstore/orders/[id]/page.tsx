@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ScreenshotPreview } from "@/components/admin/BookOrdersTable";
 import { requireAdmin } from "@/services/auth-actions";
-import { bookOrderAuditActionLabel, getBookOrderDetail } from "@/services/book-order-detail";
+import { getBookOrderDetail } from "@/services/book-order-detail";
 import { bookOrderStatusClass, bookOrderStatusLabel } from "@/services/bookstore";
 import { formatPrice } from "@/utils/money";
 
@@ -28,7 +28,7 @@ export default async function AdminBookOrderDetailPage({
 
   if (!detail) notFound();
 
-  const { order, timeline } = detail;
+  const { order } = detail;
   const subtotalPaise = order.items.reduce(
     (sum, item) => sum + item.priceAtPurchaseInrPaise * item.quantity,
     0,
@@ -41,7 +41,7 @@ export default async function AdminBookOrderDetailPage({
       </Link>
 
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <h1 className="font-serif text-2xl font-bold text-primary">
+        <h1 className="font-serif text-2xl font-semibold text-foreground">
           Order {order.id.slice(-8).toUpperCase()}
         </h1>
         <span
@@ -58,7 +58,7 @@ export default async function AdminBookOrderDetailPage({
       <p className="mt-1 text-sm text-muted">Placed {dateTimeFormat.format(order.createdAt)}</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <section className="card-elevated p-5" aria-labelledby="order-customer">
+        <section className="surface-card p-5" aria-labelledby="order-customer">
           <h2 id="order-customer" className="font-serif text-lg font-semibold text-foreground">
             Customer &amp; delivery
           </h2>
@@ -91,7 +91,7 @@ export default async function AdminBookOrderDetailPage({
           </dl>
         </section>
 
-        <section className="card-elevated p-5" aria-labelledby="order-payment">
+        <section className="surface-card p-5" aria-labelledby="order-payment">
           <h2 id="order-payment" className="font-serif text-lg font-semibold text-foreground">
             Payment &amp; shipment
           </h2>
@@ -134,7 +134,7 @@ export default async function AdminBookOrderDetailPage({
         <h2 id="order-items" className="font-serif text-lg font-semibold text-foreground">
           Items
         </h2>
-        <div className="mt-3 overflow-x-auto rounded-lg border border-border bg-surface">
+        <div className="mt-3 overflow-x-auto surface-card">
           <table className="w-full min-w-ui-640 text-left text-sm">
             <thead className="border-b border-border bg-background/50 text-muted">
               <tr>
@@ -179,32 +179,6 @@ export default async function AdminBookOrderDetailPage({
         </div>
       </section>
 
-      <section className="mt-8" aria-labelledby="order-timeline">
-        <h2 id="order-timeline" className="font-serif text-lg font-semibold text-foreground">
-          Timeline
-        </h2>
-        <ol className="mt-3 space-y-3 border-l border-border pl-5 text-sm">
-          <li>
-            <p className="font-medium text-foreground">Order placed</p>
-            <p className="text-xs text-muted">{dateTimeFormat.format(order.createdAt)}</p>
-          </li>
-          {timeline.map((entry) => (
-            <li key={entry.id}>
-              <p className="font-medium text-foreground">
-                {bookOrderAuditActionLabel(entry.action)}
-                {entry.actorEmail ? <span className="font-normal text-muted"> by {entry.actorEmail}</span> : null}
-              </p>
-              {entry.reason && <p className="text-xs text-muted">Reason: {entry.reason}</p>}
-              <p className="text-xs text-muted">{dateTimeFormat.format(entry.createdAt)}</p>
-            </li>
-          ))}
-        </ol>
-        {timeline.length === 0 && (
-          <p className="mt-3 text-xs text-muted">
-            No admin actions recorded for this order yet. Status changes made before the audit log was introduced are not listed.
-          </p>
-        )}
-      </section>
-    </div>
+      </div>
   );
 }

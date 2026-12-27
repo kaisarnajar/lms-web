@@ -4,6 +4,8 @@ import { seedBootstrap } from "./seed-bootstrap";
 import { logDemoTableCounts, seedDemoBulk } from "./seed-demo-bulk";
 import { demoContentLoginHint, seedDemoContent } from "./seed-demo-content";
 import { demoNotificationsHint, seedDemoNotifications } from "./seed-demo-notifications";
+import { seedDemoVolumeCore } from "./seed-demo-volume";
+import { seedDemoVolumeExtras } from "./seed-demo-volume-extras";
 import { generateDemoCredentials, writeDemoCredentialsFile, type DemoCredentials } from "./seed-credentials";
 import { demoStudents } from "../content/demo-students";
 import { demoStudentEmail } from "./seed-helpers";
@@ -96,42 +98,51 @@ async function assertDatabaseMigrated() {
 
 async function clearDatabase(prisma: PrismaClient) {
   console.log("Removing all current data from database...");
-  const db = prisma as any;
 
-  await prisma.$transaction([
-    db.couponUsage.deleteMany(),
-    db.couponRequest.deleteMany(),
-    db.coupon.deleteMany(),
-    db.bookOrderItem.deleteMany(),
-    db.bookOrder.deleteMany(),
-    db.shippingChargeSlab.deleteMany(),
-    db.book.deleteMany(),
-    db.courseGradeRecord.deleteMany(),
-    db.courseGrade.deleteMany(),
-    db.courseAttendanceRecord.deleteMany(),
-    db.courseAttendance.deleteMany(),
-    db.libraryItem.deleteMany(),
-    db.studentReview.deleteMany(),
-    db.dailyInspiration.deleteMany(),
-    db.siteAnnouncementImage.deleteMany(),
-    db.siteAnnouncement.deleteMany(),
-    db.courseAnnouncement.deleteMany(),
-    db.expense.deleteMany(),
-    db.coursePaymentSubmission.deleteMany(),
-    db.paymentRecord.deleteMany(),
-    db.studentNotification.deleteMany(),
-    db.enrollment.deleteMany(),
-    db.course.deleteMany(),
-    db.teacher.deleteMany(),
-    db.contactInquiry.deleteMany(),
-    db.fatwaQuestion.deleteMany(),
-    db.account.deleteMany(),
-    db.session.deleteMany(),
-    db.passwordResetToken.deleteMany(),
-    db.verificationToken.deleteMany(),
-    db.user.deleteMany(),
-    db.paymentSettings.deleteMany(),
-  ]);
+  // Remote (Neon) databases can take longer than Prisma's 5-second default
+  // transaction timeout for this many deletes.
+  await prisma.$transaction(
+    async (tx) => {
+      await tx.couponUsage.deleteMany();
+      await tx.couponRequest.deleteMany();
+      await tx.coupon.deleteMany();
+      await tx.bookStockMovement.deleteMany();
+      await tx.bookOrderItem.deleteMany();
+      await tx.bookOrder.deleteMany();
+      await tx.shippingChargeSlab.deleteMany();
+      await tx.book.deleteMany();
+      await tx.courseGradeRecord.deleteMany();
+      await tx.courseGrade.deleteMany();
+      await tx.courseAttendanceRecord.deleteMany();
+      await tx.courseAttendance.deleteMany();
+      await tx.libraryItem.deleteMany();
+      await tx.studentReview.deleteMany();
+      await tx.dailyInspiration.deleteMany();
+      await tx.siteAnnouncementImage.deleteMany();
+      await tx.siteAnnouncement.deleteMany();
+      await tx.courseAnnouncement.deleteMany();
+      await tx.expense.deleteMany();
+      await tx.coursePaymentSubmission.deleteMany();
+      await tx.paymentRecord.deleteMany();
+      await tx.studentNotification.deleteMany();
+      await tx.enrollment.deleteMany();
+      await tx.course.deleteMany();
+      await tx.teacher.deleteMany();
+      await tx.contactInquiry.deleteMany();
+      await tx.fatwaQuestion.deleteMany();
+      await tx.account.deleteMany();
+      await tx.session.deleteMany();
+      await tx.apiRefreshToken.deleteMany();
+      await tx.deviceToken.deleteMany();
+      await tx.userCartItem.deleteMany();
+      await tx.passwordResetToken.deleteMany();
+      await tx.verificationToken.deleteMany();
+      await tx.emailOutbox.deleteMany();
+      await tx.user.deleteMany();
+      await tx.paymentSettings.deleteMany();
+    },
+    { maxWait: 30_000, timeout: 180_000 },
+  );
 
   console.log("Database cleared successfully.");
 }
@@ -147,6 +158,11 @@ async function runSeedDemo(prismaClient: PrismaClient, credentials: DemoCredenti
   await seedDemoContent(prismaClient);
   await seedDemoNotifications(prismaClient);
   await seedDemoBulk(prismaClient);
+  const volume = await seedDemoVolumeCore(prismaClient, {
+    teacher: credentials.teacherPassword,
+    student: credentials.studentPassword,
+  });
+  await seedDemoVolumeExtras(prismaClient, volume.config, volume.activeEnrollmentIds);
 
   return {
     courses: await prismaClient.course.count(),
@@ -157,13 +173,14 @@ async function runSeedDemo(prismaClient: PrismaClient, credentials: DemoCredenti
     fatwas: await prismaClient.fatwaQuestion.count(),
     payments: await prismaClient.paymentRecord.count(),
     expenses: await prismaClient.expense.count(),
+    volume: volume.config,
   };
 }
 
 async function main() {
   assertDemoSeedAllowed();
   const credentials = generateDemoCredentials();
-  await runSeedDemo(prisma, credentials);
+  const summary = await runSeedDemo(prisma, credentials);
   const credentialsFile = writeDemoCredentialsFile(credentials, {
     admins: getDemoAdminEmails(),
     teachers: teachers.map((t) => t.email),
@@ -174,7 +191,7 @@ async function main() {
     "Seeded demo data: courses, teachers, library, testimonials, logins, students, finance, contact inquiries, announcements, verse/hadith, fatwa, notifications, and bulk QA datasets.",
   );
   await logDemoTableCounts(prisma);
-  console.log(demoDataSummaryHint());
+  console.log(demoDataSummaryHint(summary.volume));
   console.log(demoContentLoginHint());
   console.log(demoNotificationsHint());
   console.log(demoAdminLoginHint());
