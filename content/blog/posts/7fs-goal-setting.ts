@@ -7,11 +7,12 @@ export const sevenFsGoalSetting: BlogPost = {
   title: "The 7 Fs: How to Plan a Balanced Year as a Muslim",
   excerpt:
     "Faith, Family, Fitness, Finances, Friends, Fun and Future. A simple way to set goals for the year that gives every part of your life its right, with guidance from the Quran and Sunnah.",
-  author: "Darse Quran Academy Editorial Team",
-  publishedAt: "2026-12-23T09:30:00.000Z",
-  updatedAt: "2026-12-23T09:30:00.000Z",
+  author: "Kaisar Ahmad Najar",
+  publishedAt: "2026-12-31T03:30:00.000Z",
+  updatedAt: "2026-12-31T03:30:00.000Z",
   featuredOnHomepage: false,
   featuredAt: null,
+  indoPakArabic: true,
   coverImage: {
     src: "/blog/7fs-goal-setting/cover.webp",
     alt: "Seven glowing lanterns named Faith, Family, Fitness, Finances, Friends, Fun and Future above a path to a mosque at dawn",
@@ -19,11 +20,11 @@ export const sevenFsGoalSetting: BlogPost = {
     height: 900,
   },
   body: `
-*By the Darse Quran Academy Editorial Team*
+*By Kaisar Ahmad Najar*
 
 Every January, many of us write the same list. Lose weight. Save money. Read more Quran. By March, the list is lost and the guilt has arrived.
 
-Often the problem is not laziness. The list was lopsided. We planned for one part of life and forgot the rest, and the forgotten parts pulled us back. The man who doubles his income but no longer knows his children has not had a good year. Neither has the student who prays all night and sleeps through every class.
+Often the problem is not laziness. The list was unbalanced. We planned for one part of life and forgot the rest, and the forgotten parts pulled us back. The man who doubles his income but no longer knows his children has not had a good year. Neither has the student who prays all night and sleeps through every class.
 
 This article offers a simple way to plan the whole of your life for the year ahead, using seven words that begin with F: Faith, Family, Fitness, Finances, Friends, Fun and Future. For each one you will find what Islam teaches, a few honest questions, and goals small enough to keep. At the end, you will put it all on one page.
 
@@ -33,18 +34,16 @@ The 7 Fs are not a hadith or an Islamic term. They are a modern planning tool, a
 
 ## The night Salman taught balance
 
-The Prophet ﷺ had made Salman al-Farsi and Abu al-Darda brothers. One day Salman visited and found his brother's wife in worn, neglected clothes. He asked her why. She said that Abu al-Darda had no interest in this world.
+Salman al-Farsi and Abu al-Darda were two Companions whom the Prophet ﷺ had joined as brothers. Abu Juhaifa narrated what happened when one visited the other:
 
-Abu al-Darda came and prepared food for his guest, but said that he himself was fasting. Salman refused to eat until he ate too. At night, Abu al-Darda rose to pray. "Sleep," said Salman, and he slept. He rose again, and again Salman said, "Sleep." Near the end of the night Salman said, "Now get up," and the two of them prayed together. Then Salman told him:
+> "The Prophet (ﷺ) made a bond of brotherhood between Salman and Abu Ad-Darda'. Salman paid a visit to Abu Ad-Darda' and found Um Ad-Darda' dressed in shabby clothes and asked her why she was in that state. She replied, 'Your brother Abu Ad-Darda' is not interested in (the luxuries of) this world.' In the meantime Abu Ad-Darda' came and prepared a meal for Salman. Salman requested Abu Ad-Darda' to eat (with him), but Abu Ad-Darda' said, 'I am fasting.' Salman said, 'I am not going to eat unless you eat.' So, Abu Ad-Darda' ate (with Salman). When it was night and (a part of the night passed), Abu Ad-Darda' got up (to offer the night prayer), but Salman told him to sleep and Abu Ad-Darda' slept. After sometime Abu Ad-Darda' again got up but Salman told him to sleep. When it was the last hours of the night, Salman told him to get up then, and both of them offered the prayer. Salman told Abu Ad-Darda', 'Your Lord has a right on you, your soul has a right on you, and your family has a right on you; so you should give the rights of all those who has a right on you.' Abu Ad-Darda' came to the Prophet (ﷺ) and narrated the whole story. The Prophet (ﷺ) said, 'Salman has spoken the truth.'"\\
+> (Sahih al-Bukhari, 1968; translation taken from [sunnah.com](https://sunnah.com/bukhari:1968))
+
+These were Salman's words in Arabic:
 
 > إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ
->
-> "Your Lord has a right over you, your self has a right over you, and your family has a right over you. So give each one its right."\\
-> (Sahih al-Bukhari, 1968)
 
-When the Prophet ﷺ heard about it, he said, "Salman has spoken the truth."
-
-Notice the word Salman chose: *haqq*, a right. He did not tell his brother to worship less because worship is not important. They still stood in prayer that same night. He told him that other people, and even his own body, had a claim on him that Allah had placed there.
+Notice the word Salman chose: *haqq*, a right. He did not tell his brother to worship less because worship is not important. They still stood in prayer that same night. He told him that other people, and even his own body, had a claim on him that Allah سبحانه وتعالى had placed there.
 
 That changes what balance means. It is not about feeling relaxed, or giving every area the same number of hours. Balance means that nobody who has a right over you is left unpaid.
 
@@ -54,7 +53,7 @@ Most versions of the 7 Fs draw life as a pie with seven equal slices. A Muslim s
 
 ![A tree showing the 7 Fs: Faith is the roots, and Family, Fitness, Finances, Friends, Fun and Future are the branches](/blog/7fs-goal-setting/seven-fs-tree.webp)
 
-The Prophet ﷺ taught that actions are judged by intentions, and that each person will have what they intended (Sahih al-Bukhari, 1). With the right intention, the other six areas can become worship too. He ﷺ told Sa'd ibn Abi Waqqas that he would be rewarded for whatever he spent for Allah's sake, even the morsel he put in his wife's mouth (Sahih al-Bukhari, 56).
+The Prophet ﷺ taught that actions are judged by intentions, and that each person will have what they intended (Sahih al-Bukhari, 1). With the right intention, the other six areas can become worship too. He ﷺ told Sa'd ibn Abi Waqqas that he would be rewarded for whatever he spent for the sake of Allah سبحانه وتعالى, even the morsel he put in his wife's mouth (Sahih al-Bukhari, 56).
 
 The Quran holds both worlds in a single verse:
 
@@ -67,9 +66,9 @@ Look at the order. The Hereafter is what you seek. Your share of this world is w
 
 ## 1. Faith
 
-Start with what is obligatory. In a hadith qudsi, Allah says that nothing brings His servant closer to Him than what He has made obligatory, and that the servant then keeps drawing nearer through voluntary deeds until He loves him (Sahih al-Bukhari, 6502). So if Fajr is being missed, the first faith goal of the year is Fajr. It is not a long list of extra prayers.
+Start with what is obligatory. In a hadith qudsi, Allah سبحانه وتعالى says that nothing brings His servant closer to Him than what He has made obligatory, and that the servant then keeps drawing nearer through voluntary deeds until He loves him (Sahih al-Bukhari, 6502). So if Fajr is being missed, the first faith goal of the year is Fajr. It is not a long list of extra prayers.
 
-Next, choose something small and guard it. The Prophet ﷺ said that the deeds most beloved to Allah are the most constant, even if they are few (Sahih al-Bukhari, 6464). Two pages of Quran every day will carry you further than a full Juz on 1 January and nothing by the tenth.
+Next, choose something small and guard it. The Prophet ﷺ said that the deeds most beloved to Allah سبحانه وتعالى are the most constant, even if they are few (Sahih al-Bukhari, 6464). Two pages of Quran every day will carry you further than a full Juz on 1 January and nothing by the tenth.
 
 **Ask yourself:**
 
@@ -93,26 +92,26 @@ Family is often the first thing we say we work for, and the first thing we cance
 > "The best of you is the best to his family, and I am the best of you to my family."\\
 > (Jami' at-Tirmidhi, 3895)
 
-He lived it. When Aishah (may Allah be pleased with her) was asked what he did in his house, she said that he used to be busy serving his family, and when the time for prayer came he would go out to it (Sahih al-Bukhari, 676). He carried the heaviest responsibility on earth, and he still helped at home.
+He lived it. When Aishah (may Allah سبحانه وتعالى be pleased with her) was asked what he did in his house, she said that he used to be busy serving his family, and when the time for prayer came he would go out to it (Sahih al-Bukhari, 676). He carried the heaviest responsibility on earth, and he still helped at home.
 
-Family goals fail when they are vague. "Spend more time with my parents" is a wish. "Call my mother every evening after Maghrib" is a plan. Remember too that your family needs your attention more than your presence in the same room. A father on his phone at the dinner table is only partly home.
+Family goals fail when they are vague. "Spend more time with my parents" is a wish. "Sit with my mother every evening after Maghrib" is a plan. Remember too that your family needs your attention more than your presence in the same room. A father on his phone at the dinner table is only partly home.
 
 **Ask yourself:**
 
 - If my family were asked about my character this year, what would they say?
 - Which relative have I not spoken to for too long?
-- Do we do anything for our deen together, or only separately?
+- Do we sit together as a family to learn and practise our deen?
 
 **Goals you could set:**
 
 - One meal a day together with no phones on the table.
 - Ten minutes of Quran or Seerah as a family, three evenings a week.
-- Call or visit my parents on fixed days.
+- Sit with my parents for a while every day, with my phone away.
 - Repair one broken relationship before Ramadan.
 
 ## 3. Fitness
 
-Your body is a trust. You will use it to stand in prayer, to earn, to fast, and to carry your children. The Prophet ﷺ said that the strong believer is better and more beloved to Allah than the weak believer, while there is good in both (Sahih Muslim, 2664). Strength in that hadith begins with faith and resolve, and a healthy body is a real help to both.
+Your body is a trust. You will use it to stand in prayer, to earn, to fast, and to carry your children. The Prophet ﷺ said that the strong believer is better and more beloved to Allah سبحانه وتعالى than the weak believer, while there is good in both (Sahih Muslim, 2664). Strength in that hadith begins with faith and resolve, and a healthy body is a real help to both.
 
 He ﷺ also told Abdullah ibn Amr, who fasted every day and prayed every night, that his body had a right over him (Sahih al-Bukhari, 1975). Sleep is part of that right. So is rest.
 
@@ -175,7 +174,7 @@ This does not mean dropping everyone who is struggling. It means knowing who sha
 
 **Ask yourself:**
 
-- After an evening with my closest friends, am I nearer to Allah or further away?
+- After an evening with my closest friends, am I nearer to Allah سبحانه وتعالى or further away?
 - Who would tell me honestly that I am wrong?
 - Whom have I helped this year who could do nothing for me in return?
 
@@ -190,7 +189,7 @@ This does not mean dropping everyone who is struggling. It means knowing who sha
 
 Some readers will be surprised to see this one. Is fun really a goal for a serious Muslim?
 
-Hanzalah (may Allah be pleased with him) had the same worry. He feared that he was a hypocrite, because his heart was full when he sat with the Prophet ﷺ, but at home he laughed with his children and the feeling faded. Abu Bakr (may Allah be pleased with him) said that he felt it too. The two of them went to the Prophet ﷺ. He told them that if they stayed always in that high state, the angels would shake hands with them in their beds and on their paths. Then he said three times that there is a time for this and a time for that (Sahih Muslim, 2750).
+Hanzalah (may Allah سبحانه وتعالى be pleased with him) had the same worry. He feared that he was a hypocrite, because his heart was full when he sat with the Prophet ﷺ, but at home he laughed with his children and the feeling faded. Abu Bakr (may Allah سبحانه وتعالى be pleased with him) said that he felt it too. The two of them went to the Prophet ﷺ. He told them that if they stayed always in that high state, the angels would shake hands with them in their beds and on their paths. Then he said three times that there is a time for this and a time for that (Sahih Muslim, 2750).
 
 The Prophet ﷺ raced with his wife Aishah on a journey, and she won. Later they raced again and he won, and he told her, "This is for that race" (Sunan Abi Dawud, 2578). He had not forgotten. There is so much warmth in that one sentence.
 
@@ -222,7 +221,7 @@ In this verse, tomorrow is the Day of Judgement. So your Future has two parts. O
 
 The good news is that one goal can serve both. The Prophet ﷺ said that when a person dies, their deeds come to an end except for three: ongoing charity, knowledge that people benefit from, and a righteous child who prays for them (Sahih Muslim, 1631). A skill you teach, a child you raise well, or a well you help to dig can keep working when you no longer can.
 
-He ﷺ also said that whoever makes the Hereafter their goal, Allah places richness in their heart and gathers their affairs together, and the world comes to them anyway (Jami' at-Tirmidhi, 2465).
+He ﷺ also said that whoever makes the Hereafter their goal, Allah سبحانه وتعالى places richness in their heart and gathers their affairs together, and the world comes to them anyway (Jami' at-Tirmidhi, 2465).
 
 **Ask yourself:**
 
@@ -246,39 +245,39 @@ Reading about balance feels good. Writing it down is what helps. Take a sheet of
 3. **Pick your two lowest areas:** These get your energy first. If Faith is one of them, begin there.
 4. **Write one goal for each F:** Seven small goals are plenty. For the areas that are already healthy, the goal can simply be to protect them.
 5. **Give each goal a when and a where:** "I will read more" becomes "After Fajr, at my desk, I will read two pages."
-6. **Ask Allah:** Make dua for your plan. For the bigger decisions, pray istikhara, which the Prophet ﷺ taught his Companions for all their matters (Sahih al-Bukhari, 1166).
+6. **Ask Allah سبحانه وتعالى:** Make dua for your plan. For the bigger decisions, pray istikhara, which the Prophet ﷺ taught his Companions for all their matters (Sahih al-Bukhari, 1166).
 
 ![An open journal titled My Year, with one small handwritten goal for each of the 7 Fs](/blog/7fs-goal-setting/my-year-journal.webp)
 
-Those are examples, not orders. A mother with a newborn, a student in exam year and a retired teacher should not have the same page. Allah does not burden a soul beyond what it can bear (Surah Al-Baqarah, 2:286), so do not do it to yourself.
+Those are examples, not orders. A mother with a newborn, a student in exam year and a retired teacher should not have the same page. Allah سبحانه وتعالى does not burden a soul beyond what it can bear (Surah Al-Baqarah, 2:286), so do not do it to yourself.
 
 ## What the research says
 
 Psychologists have studied resolutions for years, and some of their findings fit well with what we have just read.
 
-- **A new beginning really does help:** Researchers Dai, Milkman and Riis found that gym visits, searches for the word "diet" and commitments to goals all rise after dates that feel like a fresh start, such as a new week, month or year. If January passes you by, the next Monday will do, and so will the first of Ramadan.
+- **A new beginning really does help:** In [a 2014 study in Management Science](https://doi.org/10.1287/mnsc.2014.1901), researchers Dai, Milkman and Riis found that gym visits, searches for the word "diet" and commitments to goals all rise after dates that feel like a fresh start, such as a new week, month or year. If January passes you by, the next Monday will do, and so will the first of Ramadan.
 - **Aim towards something, not only away from it:** In a [Swedish study of 1,066 people](https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288/), about 59% of those with goals to start or do something said they were succeeding after a year. For goals about avoiding or quitting something, it was about 47%. So write "I will be in bed by 10:30" instead of "I will stop staying up late."
-- **Decide the moment in advance:** A review of 94 tests by Gollwitzer and Sheeran found that "if this happens, then I will do that" plans gave people a clear advantage in reaching their goals. For example: "If I miss my pages after Fajr, then I will read them after Asr."
+- **Decide the moment in advance:** [A 2006 review of 94 tests](https://doi.org/10.1016/S0065-2601%2806%2938002-1) by Gollwitzer and Sheeran found that "if this happens, then I will do that" plans gave people a clear advantage in reaching their goals. For example: "If I miss my pages after Fajr, then I will read them after Asr."
 
 The five daily prayers already give a Muslim five fixed points in the day. Tie a new habit to one of them and you will not need to remember it on your own.
 
 ## Keep it alive after January
 
-A plan needs visits. Umar ibn al-Khattab (may Allah be pleased with him) is reported to have said, "Take account of yourselves before you are taken to account" (mentioned in Jami' at-Tirmidhi, under 2459). Here is an easy rhythm for that.
+A plan needs visits. Umar ibn al-Khattab (may Allah سبحانه وتعالى be pleased with him) is reported to have said, "Take account of yourselves before you are taken to account" (mentioned in Jami' at-Tirmidhi, under 2459). Here is an easy rhythm for that.
 
-- **Every night, two minutes:** What went well today? What needs forgiveness? Thank Allah for the first and ask Him for the second.
+- **Every night, two minutes:** What went well today? What needs forgiveness? Thank Allah سبحانه وتعالى for the first and ask Him for the second.
 - **Every Friday, ten minutes:** Look at your seven goals. Which F was neglected this week? Give it one hour in the coming days.
 - **Every three months, one hour:** Score all seven again. Change any goal that no longer fits.
 
 Some weeks will tilt. Exams, a new baby, an illness or the last ten nights of Ramadan will all pull hard in one direction, and that is fine. Balance is something you judge over months. What matters is that you notice the tilt and come back.
 
-You will also miss days. When you do, avoid the two common traps, which are giving up and trying to make up for everything at once. Just do the next small thing. The Prophet ﷺ told us to be eager for what benefits us, to seek Allah's help and not to give up. If something goes wrong, we are not to say "If only I had done such and such," but to say that Allah decreed it and what He willed, He did (Sahih Muslim, 2664).
+You will also miss days. When you do, avoid the two common traps, which are giving up and trying to make up for everything at once. Just do the next small thing. The Prophet ﷺ told us to be eager for what benefits us, to seek the help of Allah سبحانه وتعالى and not to give up. If something goes wrong, we are not to say "If only I had done such and such," but to say that Allah سبحانه وتعالى decreed it and what He willed, He did (Sahih Muslim, 2664).
 
 ## One year, seven rights
 
 Picture the last night of December. You are sitting with this same sheet of paper, a little creased by now. Some goals are ticked. Some were changed. One or two did not happen.
 
-But your prayers are steadier. Your mother is used to your call. You climb the stairs without stopping. You owe less and give more. You have a friend who asks about your Quran, a photo from a day when everyone laughed, and something small growing for the life to come.
+But your prayers are steadier. Your mother looks forward to your evenings together. You climb the stairs without stopping. You owe less and give more. You have a friend who asks about your Quran, a photo from a day when everyone laughed, and something small growing for the life to come.
 
 That is a balanced year, and it is not built in one heroic week. It is built from small rights, paid on time. The Quran teaches us a dua that asks for all of it at once:
 
@@ -287,6 +286,6 @@ That is a balanced year, and it is not built in one heroic week. It is built fro
 > "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."\\
 > (Surah Al-Baqarah, 2:201)
 
-May Allah put barakah in your year, and in all seven parts of it. Ameen.
+May Allah سبحانه وتعالى put barakah in your year, and in all seven parts of it. Ameen.
 `,
 };

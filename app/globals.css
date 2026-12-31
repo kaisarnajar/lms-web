@@ -531,6 +531,12 @@ body {
 .blog-content blockquote p:last-child {
   margin-bottom: 0;
 }
+.blog-content .indo-pak-arabic {
+  font-size: 1.625rem;
+  font-style: normal;
+  line-height: 2.1;
+  color: var(--foreground);
+}
 .blog-content hr {
   margin: 2rem 0 1.25rem;
   border-color: var(--border);

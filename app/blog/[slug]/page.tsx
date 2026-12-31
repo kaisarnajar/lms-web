@@ -135,7 +135,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
               </figure>
             )}
 
-            <BlogMarkdown markdown={post.body} />
+            <BlogMarkdown markdown={post.body} indoPakArabic={post.indoPakArabic} />
           </article>
         </div>
       </div>
