@@ -1998,6 +1998,46 @@ paths:
                   actionRequired: { type: array, items: { $ref: "#/components/schemas/DashboardLink" } }
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/Forbidden" }
+  /admin/analytics:
+    get:
+      tags: ["Admin: Dashboard"]
+      summary: Site analytics (Google Analytics 4), cached for five minutes
+      parameters:
+        - { name: range, in: query, description: "Days to report on; anything else means 28.", schema: { type: integer, enum: [7, 28, 90], default: 28 } }
+        - { name: user, in: query, description: "A visitor's `key`; adds `visitorPages`.", schema: { type: string } }
+      responses:
+        "200":
+          description: The report, or `configured` false and no report when Google Analytics is not connected
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  configured: { type: boolean }
+                  range: { type: integer }
+                  ranges: { type: array, items: { type: integer } }
+                  report:
+                    type: [object, "null"]
+                    properties:
+                      summary: { type: object, properties: { activeUsers: { type: integer }, sessions: { type: integer }, pageViews: { type: integer }, newUsers: { type: integer } } }
+                      pages: { type: array, items: { type: object, properties: { path: { type: string }, views: { type: integer }, users: { type: integer } } } }
+                      visitors:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            key: { type: string }
+                            userId: { type: [string, "null"], description: "Null for guests." }
+                            name: { type: [string, "null"] }
+                            email: { type: [string, "null"], description: "Null for guests and accounts that no longer exist." }
+                            sessions: { type: integer }
+                            pageViews: { type: integer }
+                      audience: { type: array, items: { type: object, properties: { country: { type: string }, device: { type: string }, sessions: { type: integer } } } }
+                  visitorPages: { type: [array, "null"], items: { type: object, properties: { path: { type: string }, views: { type: integer } } } }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/Forbidden" }
+        "502": { description: Google Analytics could not be reached, content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } } }
   # ------------------------------------------------------- Admin: Students
   /admin/students:
     get:
