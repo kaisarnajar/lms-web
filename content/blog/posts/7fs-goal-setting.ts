@@ -10,8 +10,8 @@ export const sevenFsGoalSetting: BlogPost = {
   author: "Kaisar Ahmad Najar",
   publishedAt: "2026-12-31T03:30:00.000Z",
   updatedAt: "2026-12-31T03:30:00.000Z",
-  featuredOnHomepage: false,
-  featuredAt: null,
+  featuredOnHomepage: true,
+  featuredAt: "2026-12-31T05:15:00.000Z",
   coverImage: {
     src: "/blog/7fs-goal-setting/cover.webp",
     alt: "Seven glowing lanterns named Faith, Family, Fitness, Finances, Friends, Fun and Future above a path to a mosque at dawn",
