@@ -537,6 +537,13 @@ body {
   line-height: 2.1;
   color: var(--foreground);
 }
+.blog-content .indo-pak-inline {
+  font-family: var(--font-indo-pak), "Traditional Arabic", serif;
+  font-size: 1.25em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+}
 .blog-content hr {
   margin: 2rem 0 1.25rem;
   border-color: var(--border);
