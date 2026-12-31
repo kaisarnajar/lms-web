@@ -236,6 +236,12 @@ export async function Footer() {
                 <Link href="/privacy-policy" className="font-medium transition-colors hover:text-gold-light">
                   Privacy Policy
                 </Link>
+                <span className="opacity-40" aria-hidden>
+                  •
+                </span>
+                <Link href="/delete-account" className="font-medium transition-colors hover:text-gold-light">
+                  Delete Account
+                </Link>
                 {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ? (
                   <>
                     <span className="opacity-40" aria-hidden>
