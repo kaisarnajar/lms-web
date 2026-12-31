@@ -1,5 +1,6 @@
 import type { ComponentPropsWithoutRef, ElementType } from "react";
-import ReactMarkdown, { type Components, type ExtraProps } from "react-markdown";
+import ReactMarkdown, { type Components } from "react-markdown";
+import { rehypeIndoPakArabic } from "./rehype-indo-pak-arabic";
 
 /** Each block takes its direction from its own text, so an Urdu or Arabic line reads right to left. */
 function autoDir<T extends ElementType>(Tag: T) {
@@ -18,19 +19,6 @@ const components: Components = {
   li: autoDir("li"),
 };
 
-/** Paragraphs that start with an Arabic letter are shown in the Indo-Pak script. */
-function IndoPakParagraph({ node, children, ...props }: ComponentPropsWithoutRef<"p"> & ExtraProps) {
-  const first = node?.children[0];
-  const isArabic = first?.type === "text" && /^\P{L}*\p{Script=Arabic}/u.test(first.value);
-  return (
-    <p dir="auto" {...props} className={isArabic ? "indo-pak-arabic" : undefined}>
-      {children}
-    </p>
-  );
-}
-
-const indoPakComponents: Components = { ...components, p: IndoPakParagraph };
-
 /**
  * The body of a blog post from content/blog. Every post gets the same
  * typography from the `.blog-content` rules in app/globals.css; posts carry
@@ -39,7 +27,9 @@ const indoPakComponents: Components = { ...components, p: IndoPakParagraph };
 export function BlogMarkdown({ markdown, indoPakArabic = false }: { markdown: string; indoPakArabic?: boolean }) {
   return (
     <div className="blog-content mt-8 text-base leading-relaxed text-foreground">
-      <ReactMarkdown components={indoPakArabic ? indoPakComponents : components}>{markdown}</ReactMarkdown>
+      <ReactMarkdown components={components} rehypePlugins={indoPakArabic ? [rehypeIndoPakArabic] : []}>
+        {markdown}
+      </ReactMarkdown>
     </div>
   );
 }

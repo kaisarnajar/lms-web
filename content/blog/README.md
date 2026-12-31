@@ -22,6 +22,8 @@ The body holds the text only: no colours, fonts, underlines or inline HTML.
 | Course / bookstore links at the end | a `-` list of `[link text](url)` |
 | "About the Author" note | after a `---` line, the whole paragraph in `*italics*` |
 
+Arabic is shown in the Indo-Pak script automatically; Urdu paragraphs are not.
+
 Bold is only for the term that leads a list item. Keep quotation marks and
 Arabic text exactly as written. In the TypeScript template string a Markdown
 line break is written `\\` (an escaped backslash).
